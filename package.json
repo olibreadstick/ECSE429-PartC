@@ -1,0 +1,20 @@
+{
+  "name": "ecse429-partc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ECSE 429 - Non-functional testing of the TodoManager REST API",
+  "type": "module",
+  "scripts": {
+    "test": "mocha 'test/{JSON,XML}/*.js' --ignore test/JSON/projectBugsExpected.js --ignore test/JSON/todoBugsExpected.js",
+    "test:performance:helpers": "node performance/verifyHelpers.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "chai": "^6.3.0",
+    "chai-http": "^5.1.2",
+    "fast-xml-parser": "^5.11.2",
+    "mocha": "^12.0.3"
+  }
+}
