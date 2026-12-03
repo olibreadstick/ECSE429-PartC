@@ -8,7 +8,8 @@
     "test": "mocha 'test/{JSON,XML}/*.js' --ignore test/JSON/projectBugsExpected.js --ignore test/JSON/todoBugsExpected.js",
     "test:performance:helpers": "node performance/verifyHelpers.js",
     "test:performance:generator": "node performance/verifyProjectGenerator.js",
-    "test:performance:projects": "node performance/projects.performance.js"
+    "test:performance:projects": "node performance/projects.performance.js",
+    "test:performance:todos": "node performance/todos.performance.js"
   },
   "engines": {
     "node": ">=18"
